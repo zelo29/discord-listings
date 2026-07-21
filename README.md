@@ -49,4 +49,16 @@
   - Bad rating system
   - Bad moderaion.
   - Small tags count.
+  - ### [DiscordPlace](https://discordplace.com)
+  DiscordPlace is a server and bot listing that ranks by real-time voice and text activity instead of raw member count. Available in 31 languages.
+  #### Pros:
+  - Ranking based on real activity (live voice and text), not just member count — inactive servers don't stay on top
+  - Rating system with reviews (0.5-5 stars) and owner replies
+  - Lists both servers and bots
+  - Discord bot with `/bump` (every 2h) and `/review`
+  - Strong French-speaking audience. If you have a French-based server, you'll reach target audience
+  - Free to list, and small traffic means it's easy to break into the top
+  - Embeddable live activity badge for your own website
+  #### Cons:
+  - Small traffic (young listing) — nowhere near DISBOARD volume
   
